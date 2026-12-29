@@ -3,10 +3,7 @@ import numpy as np
 import pandas as pd
 import plotly.express as px
 import streamlit as st
-
-india2 = pd.read_csv(
-    r"C:\Users\Harsh\Downloads\Telegram Desktop\india2.csv"
-)
+india2 = pd.read_csv("india2.csv")
 
 # State dropdown
 list_states = sorted(india2['State_name'].dropna().unique())
